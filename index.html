@@ -1,0 +1,211 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>potifolio
+    </title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        .pagina {
+            width: 700px;
+            height: 1100px;
+            background-image: url('https://img.freepik.com/fotos-gratis/borrao-de-luxo-abstrato-gradiente-de-cor-cinza-usado-como-parede-de-estudio-de-fundo-para-exibir-seus-produtos_1258-54646.jpg?semt=ais_hybrid&w=740&q=80');
+        }
+
+        .cab {
+            position: relative;
+            display: inline-block;
+        }
+
+        .imagemfundo>img {
+            width: 700px;
+            height: 250px;
+        }
+
+        .imagem-sobreposta {
+            position: absolute;
+            top: 30%;
+            left: 10%;
+            transform: translate(-50%, -50%);
+            width: 120px;
+            height: 120px;
+        }
+
+        .nome {
+            position: absolute;
+            top: 15%;
+            left: 20%;
+            font-size: 65px;
+            color: aliceblue;
+        }
+
+        .sobrenome {
+            position: absolute;
+            top: 38%;
+            left: 25%;
+            font-size: 30px;
+            color: aliceblue;
+        }
+
+        .profissional {
+            position: absolute;
+            top: 150%;
+            left: 0%;
+            font-size: 14px;
+            width: 350px;
+        }
+
+        .dados {
+            width: 100%;
+            height: 100px;
+            text-align: center;
+        }
+
+        .painelesquerdo {
+            width: 40%;
+            height: 120px;
+            float: left;
+            margin: 5%;
+        }
+
+        .painelesquerdo>p {
+            text-align: center;
+        }
+
+        .painelesquerdo>ul {
+            list-style-position: inside;
+            padding-left: 10px;
+        }
+
+        .paineldireito {
+            width: 40%;
+            height: 120px;
+            float: right;
+            margin: 5%;
+        }
+
+        .paineldireito>p {
+            text-align: center;
+        }
+
+        .paineldireito>ul {
+            list-style-position: inside;
+            padding-left: 10px;
+        }
+
+        .softerandhardskills {
+            width: 40%;
+            height: 120px;
+            margin: 5%;
+        }
+
+        .sonhos {
+            position: relative;
+            display: inline-block;
+            width: 700px;
+            height: 350px;
+        }
+
+        .imagem-sobreposta-sonhos {
+            position: absolute;
+            top: 25%;
+            left: 13%;
+            transform: translate(700%, -140%);
+        }
+
+        .imagem-sobreposta-sonhos>img {
+            width: 75px;
+            height: auto;
+        }
+    </style>
+</head>
+
+<body>
+    <div class="pagina">
+        <div class="cab">
+            <div class="imagemfundo">
+                <img src="fundoportifolio2.png" alt="Imagem de fundo">
+            </div>
+            <img src="perfil.png" alt="Imagem Perfil"
+                class="imagem-sobreposta">
+            <div class="nome"><strong>
+                    <P>GABRIEL</P>
+            </div>
+            <div class="sobrenome">
+                <P>Rodrigues Ferreira</P>
+                </strong>
+                <br>
+                <p>
+                    <hr>
+                </p>
+                <div class="profissional">Profissional Área de ti • Suporte N2 PLENO <br>
+                    Service Desk • Monitoramento • Design • Artista
+                </div>
+            </div>
+        </div>
+        <div class="dados">
+            <p>28 Anos • Brasileiro • Solteiro</p><br>
+            <p>Carteira Nascional de Habilitação: A/B obs: EAR.</p><br>
+            <p>Residência: Rua camburiu 92 - Parque do Agreste.</p><br>
+            <p>Escolaridade: Técnico Incompleto (conclusão 06/26)</p>
+            <hr>
+        </div>
+
+        <div class="painelesquerdo">
+            <p>Profissional</p>
+            <hr>
+            <ul>
+                <li>2 Anos Arcos Dourados (Mc Donald's)</li>
+                <li>1 Ano Burguer King</li>
+                <li>4 Anos atacadão</li>
+                <li>1 Ano Quality Digital</li>
+                <br>
+        </div>
+        <div class="paineldireito">
+            <p>Projetos</p>
+            <hr>
+            <ul>
+                <li>SolucVS (App No Code)</li>
+                <li>Páginas HTML</li>
+                <li>Apps (HTML / Flutter)</li>
+                <li>Projetos Design</li>
+                <li>Hobbies</li>
+            </ul>
+        </div>
+        <h3 style="text-align: center;">Softer and Hard Skills</h3>
+        <hr>
+        <div class="softerandhardskills">
+            <ul>
+                <li>Lógica de Programação</li>
+                <li>Oratória</li>
+                <li>Trabalho em equipe</li>
+                <li>HTML (Front End)</li>
+                <li>Cisco</li>
+                <li>Redes</li>
+                <li>Linux (Red Hat Enterprise Linux)</li>
+            </ul>
+        </div>
+        <div class="sonhos">
+            <div class="imagem-sobreposta-sonhos">
+                <img src="https://cdn-icons-png.flaticon.com/512/5495/5495723.png" alt="Imagem de fundo">
+            </div>
+            <H2 style="text-align: center;">Sonhos</H2>
+            <hr>
+            <br>
+            <p style="padding: 5%;">
+                Trabalho e estudo para ensinar e inspirar pessoas, tanto como um líder ou como um profissional da
+                educação, acredito piamente que a base para uma sociedade extruturada é o ensino e a educação. <br>
+                Penso em algum dia trabalhar para fora do país como freelancer nas horas vagas.
+            </p>
+        </div>
+    </div>
+</body>
+
+</html>
